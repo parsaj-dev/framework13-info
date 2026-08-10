@@ -1,0 +1,14 @@
+[Unit]
+Description=Regenerate framework13-info machine context bundle
+Documentation=https://github.com/parsa-j42/framework13-info
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+Environment=REFRESH=1
+WorkingDirectory=%h/tweaks/framework13-info
+ExecStart=%h/tweaks/framework13-info/regenerate.sh
+TimeoutStartSec=30min
+Nice=10
+IOSchedulingClass=idle

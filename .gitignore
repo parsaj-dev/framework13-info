@@ -1,0 +1,5 @@
+sources/
+*.md
+!README.md
+system-config/
+config.env
