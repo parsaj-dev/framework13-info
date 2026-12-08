@@ -1,6 +1,6 @@
 [Unit]
 Description=Regenerate framework13-info machine context bundle
-Documentation=https://github.com/parsa-j42/framework13-info
+Documentation=https://github.com/parsaj-dev/framework13-info
 After=network-online.target
 Wants=network-online.target
 
